@@ -1112,5 +1112,7 @@ html:()=>`<div style="flex:1;display:flex;flex-direction:column;justify-content:
  <h1 class="t in" style="font-size:150px;margin:0;line-height:.9">Questions<span class="c">?</span></h1></div>`,
 notes:`Close with thanks and the reference list on screen.`});
 
+/* slides removed from the lesson, by original slide number of 40 */
+[10, 17, 22, 35, 36, 37, 38, 39].sort((a,b)=>b-a).forEach(n=>S.splice(n-1,1));
 DECK.start();
 }
