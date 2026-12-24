@@ -1,6 +1,6 @@
 # Working on this site
 
-> **Retired.** The website now lives in [tranquil-melomakarona-91f8dd](https://github.com/kyliansavary/tranquil-melomakarona-91f8dd), which Netlify publishes from. Make all edits there.
+> **Retired.** The website now lives in [kyliansavary.github.io](https://github.com/kyliansavary/kyliansavary.github.io). Make all edits there.
 
 - This repository is the only source for the website. Start from the latest `main`; never rebuild from a live Netlify site or an old zip.
 - The site is published at tranquil-melomakarona-91f8dd.netlify.app. Ignore savary-flight-training.netlify.app.

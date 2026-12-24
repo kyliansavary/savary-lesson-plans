@@ -1,6 +1,6 @@
 # Savary Lesson Plans
 
-> **Retired.** The website now lives in [tranquil-melomakarona-91f8dd](https://github.com/kyliansavary/tranquil-melomakarona-91f8dd), which Netlify publishes from. Make all edits there.
+> **Retired.** The website now lives in [kyliansavary.github.io](https://github.com/kyliansavary/kyliansavary.github.io). Make all edits there.
 
 The website's source. The `main` branch is always the latest version.
 
