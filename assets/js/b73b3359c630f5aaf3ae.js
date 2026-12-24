@@ -1715,5 +1715,6 @@ html:()=>`<div style="flex:1;display:flex;flex-direction:column;justify-content:
 notes:`Close with a thank-you and the reference list on screen.`});
 /* slides removed from the lesson, by original slide number of 77 */
 [7, 10, 12, 14, 19, 28, 31, 39, 41, 45, 47, 59, 60, 61, 62, 66, 67, 70, 72, 73, 74, 75, 76].sort((a,b)=>b-a).forEach(n=>S.splice(n-1,1));
+S.splice(S.findIndex(s=>s.id==='rc2'),1);
 DECK.start();
 }
